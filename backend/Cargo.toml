@@ -1,0 +1,16 @@
+[package]
+name = "crosspath-backend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4"
+argon2 = "0.5"
+chrono = { version = "0.4", features = ["serde"] }
+crosspath-shared = { path = "../shared" }
+password-hash = "0.5"
+rand_core = { version = "0.6", features = ["getrandom"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+uuid = { version = "1", features = ["serde", "v4"] }

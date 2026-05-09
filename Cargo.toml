@@ -1,0 +1,4 @@
+[workspace]
+members = ["backend", "shared", "frontend"]
+default-members = ["backend"]
+resolver = "2"
